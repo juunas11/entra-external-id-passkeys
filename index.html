@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>External ID passkey demo</title>
+  </head>
+  <body>
+    <main>
+      <h1>External ID passkey demo</h1>
+      <p>Sign-in is handled by Microsoft Entra. Manage your passkeys below.</p>
+      <p id="status" role="status"></p>
+      <button id="sign-in" type="button">Sign in</button>
+      <button id="sign-out" type="button" hidden>Sign out</button>
+      <section id="management" hidden>
+        <h2>Your passkeys</h2>
+        <p>Deleting the passkey used for this session may sign you out.</p>
+        <button id="refresh" type="button">Load or refresh passkeys</button>
+        <ul id="passkeys"></ul>
+        <form id="register">
+          <label for="name">Name for the new passkey</label>
+          <input id="name" maxlength="64">
+          <button type="submit">Register a passkey</button>
+        </form>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
